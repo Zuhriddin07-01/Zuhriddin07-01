@@ -40,23 +40,31 @@ Python Backend Developer | Django & FastAPI
 
 ## 🚀 Featured Projects
 
-### ShifoMed
-Hospital Appointment Booking Platform.
+### Zavq Restaurant
 
-[View Repository](https://github.com/Zuhriddin07-01/SHifomed)
+Django and DRF application for restaurant menus, shopping carts, customer orders, and staff order management.
+
+[Repository](https://github.com/Zuhriddin07-01/zavq-restoran) · [README](https://github.com/Zuhriddin07-01/zavq-restoran/blob/main/README.md)
+
+### ShifoMed
+
+Flask and SQLAlchemy application for doctor search, appointment scheduling, and an admin dashboard.
+
+[Repository](https://github.com/Zuhriddin07-01/project_loyiha) · [README](https://github.com/Zuhriddin07-01/project_loyiha/blob/main/README.md)
 
 ### E-Commerce Backend
-Team project using FastAPI and SQLAlchemy.
 
-[View Repository](https://github.com/Zuhriddin07-01/sqlalchemy_1) · [View Updated README](https://github.com/Zuhriddin07-01/sqlalchemy_1/blob/main/README.md)
+FastAPI and SQLAlchemy team project for product listings, order creation, and API-key protected write endpoints.
 
----
+[Repository](https://github.com/Zuhriddin07-01/sqlalchemy_1) · [README](https://github.com/Zuhriddin07-01/sqlalchemy_1/blob/main/README.md)
 
 ### Construction Services API
 
-Django REST Framework API for builder profiles, service listings, and client orders.
+Django REST Framework API for builder profiles, service listings, client orders, and reviews.
 
-[View Repository](https://github.com/Zuhriddin07-01/Construction) · [View README](https://github.com/Zuhriddin07-01/Construction/blob/main/README.md)
+[Repository](https://github.com/Zuhriddin07-01/Construction) · [README](https://github.com/Zuhriddin07-01/Construction/blob/main/README.md)
+
+---
 
 ## 🏆 Certifications & Achievements
 
