@@ -56,7 +56,7 @@ Team project using FastAPI and SQLAlchemy.
 
 Django REST Framework API for builder profiles, service listings, and client orders.
 
-[View Repository](https://github.com/Zuhriddin07-01/Construction) · [View README](https://github.com/Zuhriddin07-01/Construction/blob/portfolio/construction/README.md)
+[View Repository](https://github.com/Zuhriddin07-01/Construction) · [View README](https://github.com/Zuhriddin07-01/Construction/blob/main/README.md)
 
 ## 🏆 Certifications & Achievements
 
