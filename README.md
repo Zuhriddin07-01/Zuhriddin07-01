@@ -48,7 +48,7 @@ Hospital Appointment Booking Platform.
 ### E-Commerce Backend
 Team project using FastAPI and SQLAlchemy.
 
-[View Repository](https://github.com/Zuhriddin07-01/sqlalchemy_1)
+[View Repository](https://github.com/Zuhriddin07-01/sqlalchemy_1) · [View Updated README](https://github.com/Zuhriddin07-01/sqlalchemy_1/blob/portfolio/ecommerce-api/README.md)
 
 ---
 
